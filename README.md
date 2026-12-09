@@ -1,47 +1,53 @@
 
 # Zein Khalid
 
-**Full-Stack Software Developer | UI/UX Designer | Aspiring AI Engineer**
+Full-Stack Software Developer | UI/UX Designer | Aspiring AI Engineer
 
-I'm a Computer Science graduate and software developer interested in building thoughtful digital experiences and intelligent software systems.
+## Introduction
 
-My background is in frontend and full-stack development, working with technologies like React, Next.js, TypeScript, and Tailwind CSS. I enjoy turning designs into functional products, building scalable applications, and exploring how AI can make software more useful.
-
-## Technical Skills
-
-- **Frontend:** React, Next.js, TypeScript, JavaScript, Tailwind CSS
-- **Backend:** Node.js, Express.js, REST APIs, MongoDB
-- **AI & ML:** LLM Integrations, Prompt Engineering, RAG, Python
-- **Design:** Figma, UI/UX Design, Responsive Web Design
-- **Tools:** Git, GitHub, Vercel, Payload CMS
+I'm a Computer Science graduate and software developer passionate about building modern web applications, intuitive user experiences, and AI-powered solutions. My primary focus is frontend and full-stack development, with growing interests in AI engineering, machine learning, and intelligent systems.
 
 ## Experience
 
-**Junior Software Developer — Filinvest Land Philippines**
+### Junior Software Developer — Filinvest Land Philippines
 
-Worked on real-estate web applications using React, Next.js, TypeScript, and Tailwind CSS. Developed reusable components, integrated CMS APIs, and improved website performance and responsiveness.
+Worked on real estate web applications using React, Next.js, TypeScript, and Tailwind CSS. Translated Figma designs into responsive interfaces, developed reusable components, integrated Payload CMS APIs, and contributed to website performance and optimization.
 
-## Selected Projects
+### Junior Technical Support — Bangko Mabuhay
 
-- **Verity** — An evidence-first AI knowledge intelligence platform focused on grounded research, source verification, and trustworthy AI-generated answers.
-- **Talk to Zein** — An AI-powered personal portfolio assistant that lets visitors explore my background and projects through conversation.
-- **Jetour** — A flight-booking application developed as a capstone project.
-- **Metro Manila Route App** — A Google Maps-based navigation application with offline caching.
+Handled hardware and software troubleshooting, workstation configuration, system maintenance, and basic network support.
+
+## Technical Background
+
+I work primarily with React, Next.js, TypeScript, JavaScript, Tailwind CSS, Node.js, Express.js, MongoDB, and REST APIs. I also have experience with Figma, Git, GitHub, Vercel, and Payload CMS.
+
+## Projects
+
+### Verity
+
+An evidence-first AI knowledge intelligence platform designed to help users research, analyze, and verify information through source-grounded AI responses.
+
+### Talk to Zein
+
+An AI-powered portfolio assistant that allows visitors to explore my background, experience, and projects through natural conversations.
+
+### Jetour
+
+A flight-booking web application developed as a capstone project, featuring flight search and booking functionality.
+
+### Metro Manila Route App
+
+A navigation application built with Google Maps integration and offline caching capabilities.
 
 ## Currently Exploring
 
-- AI Engineering and LLM Application Development
-- Retrieval-Augmented Generation (RAG)
-- AI Agents and Intelligent Automation
-- Python and Machine Learning Foundations
-- System Design and Software Architecture
+I'm currently focusing on AI engineering, large language models, Retrieval-Augmented Generation, AI agents, Python, machine learning foundations, and software architecture.
 
 ## Connect With Me
 
-- **Portfolio:** https://byzeinkhalid.vercel.app/
-- **GitHub:** https://github.com/zeintzaeyves
-- **AI Portfolio Assistant:** https://talk-to-zein.vercel.app/
+Portfolio: https://byzeinkhalid.vercel.app/
 
----
+GitHub: https://github.com/zeintzaeyves
 
-*Always learning, building, and experimenting with ideas.*
+AI Portfolio Assistant: https://talk-to-zein.vercel.app/
+
