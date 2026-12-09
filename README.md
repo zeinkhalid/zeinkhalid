@@ -1,36 +1,47 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Getting Started
+# Zein Khalid
 
-First, run the development server:
+**Full-Stack Software Developer | UI/UX Designer | Aspiring AI Engineer**
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+I'm a Computer Science graduate and software developer interested in building thoughtful digital experiences and intelligent software systems.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+My background is in frontend and full-stack development, working with technologies like React, Next.js, TypeScript, and Tailwind CSS. I enjoy turning designs into functional products, building scalable applications, and exploring how AI can make software more useful.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Technical Skills
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Frontend:** React, Next.js, TypeScript, JavaScript, Tailwind CSS
+- **Backend:** Node.js, Express.js, REST APIs, MongoDB
+- **AI & ML:** LLM Integrations, Prompt Engineering, RAG, Python
+- **Design:** Figma, UI/UX Design, Responsive Web Design
+- **Tools:** Git, GitHub, Vercel, Payload CMS
 
-## Learn More
+## Experience
 
-To learn more about Next.js, take a look at the following resources:
+**Junior Software Developer — Filinvest Land Philippines**
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Worked on real-estate web applications using React, Next.js, TypeScript, and Tailwind CSS. Developed reusable components, integrated CMS APIs, and improved website performance and responsiveness.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Selected Projects
 
-## Deploy on Vercel
+- **Verity** — An evidence-first AI knowledge intelligence platform focused on grounded research, source verification, and trustworthy AI-generated answers.
+- **Talk to Zein** — An AI-powered personal portfolio assistant that lets visitors explore my background and projects through conversation.
+- **Jetour** — A flight-booking application developed as a capstone project.
+- **Metro Manila Route App** — A Google Maps-based navigation application with offline caching.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Currently Exploring
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- AI Engineering and LLM Application Development
+- Retrieval-Augmented Generation (RAG)
+- AI Agents and Intelligent Automation
+- Python and Machine Learning Foundations
+- System Design and Software Architecture
+
+## Connect With Me
+
+- **Portfolio:** https://byzeinkhalid.vercel.app/
+- **GitHub:** https://github.com/zeintzaeyves
+- **AI Portfolio Assistant:** https://talk-to-zein.vercel.app/
+
+---
+
+*Always learning, building, and experimenting with ideas.*
